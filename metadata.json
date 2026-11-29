@@ -1,0 +1,6 @@
+{
+  "name": "ShareMela — Status, Short Series & Live",
+  "description": "Create photo quotes, watch short drama series, join live rooms, and read daily India news updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
